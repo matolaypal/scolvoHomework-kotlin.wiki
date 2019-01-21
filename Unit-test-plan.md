@@ -1,6 +1,10 @@
 **Short description:**
 
-The application recieve two map as imput. The first called 'client' and there's no rule what refer to it (therefore isn't in this test plan scope). The second is 'address' (what will process as data attribute of Address class) what has 'PostalCode' and 'City' as mandatory and 'Address' as optional keys.
+The application receives two maps as input. The first called 'client' and there's no rule what refer to it (therefore isn't in this test plan scope). The second is 'address' (what will process as data attribute of Address class) what has 'PostalCode' and 'City' as mandatory and 'Address' as optional keys.
+
+**Note for NULL cases:**
+It's no sense to check (even if it's compiled to Java) because Kotlin has nullable and non-null types and currently the application working with the second types. (It can be a different case if input provided as e.g.: JSON message.)
+
 
 ###### INPUT DATA
 ```
@@ -31,31 +35,31 @@ It is an interface what has to retrieve address as string. It has two method:
 Get string data from an Address object data attribute. Or get empty string if validation failed.
 
 Cases:
-* whenDataIsRight
+* when data right
   * Excpected: full string
-* whenAddressMissing
+* when Address missing
   * Excpected: short string
-* whenPostalCodeIsInvalid
+* when PostalCode invalid
   * Excpected: empty string
 
 ### validateAddress
 Validate data attribute of an Address object.
 
 Cases:
-* whenDataIsRight
+* when data right
   * Excpected: Boolean true
 
-* whenPostalCodeNotExist
+* when PostalCode not exist
   * Excpected: MissingArgument exception
 
-* whenPostalCodeEmpty
+* when PostalCode empty
   * Excpected: InvalidArgument exception
 
-* whenPostalCodeInvalid
+* when PostalCode invalid
   * Excpected: Boolean false
 
-* whenCityNotExist
+* when City not exist
   * Excpected: MissingArgument exception
 
-* whenCityEmpty
+* when City empty
   * Excpected: InvalidArgument exception
