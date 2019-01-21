@@ -2,7 +2,7 @@
 
 The application receives two maps as input. The first called 'client' and there's no rule what refer to it (therefore isn't in this test plan scope). The second is 'address' (what will process as data attribute of Address class) what has 'PostalCode' and 'City' as mandatory and 'Address' as optional keys.
 
-**Note for NULL cases:**
+**Note for NULL value cases:**
 It's no sense to check (even if it's compiled to Java) because Kotlin has nullable and non-null types and currently the application working with the second types. (It can be a different case if input provided as e.g.: JSON message.)
 
 
