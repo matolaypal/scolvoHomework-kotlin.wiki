@@ -1,4 +1,3 @@
-# Unit test plan
 **Short description:**
 
 The application recieve two map as imput. The first called 'client' and there's no rule what refer to it (therefore isn't in this test plan scope). The second is 'address' (what will process as data attribute of Address class) what has 'PostalCode' and 'City' as mandatory and 'Address' as optional keys.
